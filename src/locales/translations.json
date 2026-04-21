@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "languageName": { "en": "English", "fi": "Suomi" },
+    "languageLabel": { "en": "EN", "fi": "FI" }
+  },
+  "common": {
+    "brand": "VoltSource",
+    "phone": "+358 123-456789",
+    "phoneDisplay": "(+358) 123-456789",
+    "phoneHref": "tel:+358123456789",
+    "email": "info@voltsource.com",
+    "addressLine1": "Yliopistokatu 7",
+    "addressLine2": "80100 Joensuu",
+    "quoteCta": { "en": "Get Free Quote", "fi": "Pyydä ilmainen tarjous" },
+    "requestService": { "en": "Request Service", "fi": "Pyydä palvelu" },
+    "talkToExpert": { "en": "Talk to an Expert", "fi": "Keskustele asiantuntijan kanssa" },
+    "callNow": { "en": "Call Now", "fi": "Soita nyt" },
+    "viewOpenings": { "en": "View Openings", "fi": "Katso avoimet paikat" },
+    "sendMessage": { "en": "Send Your Message", "fi": "Lähetä viesti" },
+    "privacyPolicy": { "en": "Privacy Policy", "fi": "Tietosuojakäytäntö" },
+    "termsOfService": { "en": "Terms of Service", "fi": "Käyttöehdot" },
+    "sitemap": { "en": "Sitemap", "fi": "Sivukartta" }
+  },
+  "navbar": {
+    "navigation": [
+      { "path": "/", "name": { "en": "Home", "fi": "Etusivu" } },
+      { "path": "/services", "name": { "en": "Services", "fi": "Palvelut" } },
+      { "path": "/about", "name": { "en": "About", "fi": "Meistä" } },
+      { "path": "/careers", "name": { "en": "Careers", "fi": "Ura" } },
+      { "path": "/contact", "name": { "en": "Contact", "fi": "Yhteys" } }
+    ],
+    "switcher": {
+      "ariaLabel": { "en": "Switch language", "fi": "Vaihda kieli" },
+      "hint": { "en": "Language", "fi": "Kieli" }
+    }
+  },
+  "footer": {
+    "description": {
+      "en": "Premium residential and commercial electrical services. Your trusted local partner for safety, efficiency, and expert craftsmanship.",
+      "fi": "Laadukkaat sähköpalvelut koteihin ja yrityksille. Luotettava paikallinen kumppani turvallisuuteen, tehokkuuteen ja ammattitaitoiseen toteutukseen."
+    },
+    "quickLinksTitle": { "en": "Quick Links", "fi": "Pikalinkit" },
+    "contactTitle": { "en": "Contact Info", "fi": "Yhteystiedot" },
+    "emergencyTitle": { "en": "Emergency Service", "fi": "Päivystyspalvelu" },
+    "emergencyText": {
+      "en": "Available 24/7 for urgent electrical issues and hazardous situations.",
+      "fi": "Saatavilla 24/7 kiireellisiin sähkövikoihin ja vaaratilanteisiin."
+    },
+    "emergencyCta": { "en": "Call Emergency", "fi": "Soita päivystykseen" },
+    "copyright": {
+      "en": "VoltSource Electrical Services. All rights reserved.",
+      "fi": "VoltSource Sähköpalvelut. Kaikki oikeudet pidätetään."
+    }
+  },
+  "home": {
+    "hero": {
+      "badge": { "en": "Premium Electrical Services", "fi": "Laadukkaat sähköpalvelut" },
+      "callCta": { "en": "Call {phone}", "fi": "Soita {phone}" },
+      "slides": [
+        {
+          "image": "https://images.unsplash.com/photo-1660330589693-99889d60181e?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3Dhttps://images.unsplash.com/photo-1660330589693-99889d60181e?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "title": { "en": "Professional Electricians You Can Rely On", "fi": "Ammattisähköasentajat, joihin voit luottaa" },
+          "subtitle": {
+            "en": "Safe. Fast. Certified electrical services for your peace of mind.",
+            "fi": "Turvalliset, nopeat ja sertifioidut sähköpalvelut mielenrauhaasi varten."
+          }
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1772567733035-edbd44fb56b1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "title": { "en": "Modern Lighting for a Modern Home", "fi": "Modernia valaistusta moderniin kotiin" },
+          "subtitle": {
+            "en": "Transform your space with expert lighting design and installation.",
+            "fi": "Muuta tilasi ilmettä asiantuntevalla valaistussuunnittelulla ja asennuksella."
+          }
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1920",
+          "title": { "en": "Commercial Power Solutions", "fi": "Sähköratkaisut yrityksille" },
+          "subtitle": {
+            "en": "Reliable industrial-grade electrical services for your business.",
+            "fi": "Luotettavat teollisuustason sähköpalvelut yrityksesi tarpeisiin."
+          }
+        }
+      ]
+    },
+    "trustBar": {
+      "points": [
+        {
+          "id": "licensed",
+          "title": { "en": "Licensed & Insured", "fi": "Luvanvarainen & vakuutettu" },
+          "text": { "en": "Full peace of mind", "fi": "Täysi mielenrauha" }
+        },
+        {
+          "id": "response",
+          "title": { "en": "Fast Response", "fi": "Nopea vaste" },
+          "text": { "en": "We value your time", "fi": "Arvostamme aikaasi" }
+        },
+        {
+          "id": "experts",
+          "title": { "en": "Certified Experts", "fi": "Sertifioidut asiantuntijat" },
+          "text": { "en": "Highly skilled team", "fi": "Korkeasti koulutettu tiimi" }
+        },
+        {
+          "id": "support",
+          "title": { "en": "Local Support", "fi": "Paikallinen tuki" },
+          "text": { "en": "Serving Joensuu area", "fi": "Palvelemme Joensuun alueella" }
+        }
+      ]
+    },
+    "servicePreview": {
+      "eyebrow": { "en": "Our Expertise", "fi": "Osaamisemme" },
+      "title": {
+        "en": "Comprehensive Electrical Solutions for Every Need",
+        "fi": "Kattavat sähköratkaisut kaikkiin tarpeisiin"
+      },
+      "viewAll": { "en": "View All Services", "fi": "Katso kaikki palvelut" },
+      "learnMore": { "en": "Learn More", "fi": "Lue lisää" }
+    },
+    "values": {
+      "eyebrow": { "en": "Our Values", "fi": "Arvomme" },
+      "title": {
+        "en": "Why VoltSource is the Most Trusted Name in Power",
+        "fi": "Miksi VoltSource on sähkötöiden luotetuin nimi"
+      },
+      "reasons": [
+        {
+          "id": "safety",
+          "title": { "en": "Safety First", "fi": "Turvallisuus ensin" },
+          "text": {
+            "en": "Rigorous safety protocols and fully insured work.",
+            "fi": "Tiukat turvallisuuskäytännöt ja täysin vakuutettu työ."
+          }
+        },
+        {
+          "id": "craft",
+          "title": { "en": "Expert Clean Craft", "fi": "Huolellinen työnjälki" },
+          "text": {
+            "en": "We leave your space cleaner than we found it.",
+            "fi": "Jätämme tilan siistimmäksi kuin saapuessamme."
+          }
+        },
+        {
+          "id": "pricing",
+          "title": { "en": "Transparent Pricing", "fi": "Läpinäkyvä hinnoittelu" },
+          "text": {
+            "en": "No hidden fees, ever. Detailed upfront quotes.",
+            "fi": "Ei piilokuluja. Selkeät tarjoukset etukäteen."
+          }
+        },
+        {
+          "id": "modern",
+          "title": { "en": "Modern Solutions", "fi": "Modernit ratkaisut" },
+          "text": {
+            "en": "The latest tech for efficiency and performance.",
+            "fi": "Uusinta teknologiaa tehokkuuteen ja suorituskykyyn."
+          }
+        }
+      ],
+      "imageAlt": { "en": "Electrician working", "fi": "Sähköasentaja työssä" },
+      "experienceValue": "10+",
+      "experienceLabel": { "en": "Years Experience", "fi": "Vuotta kokemusta" },
+      "experienceText": {
+        "en": "Over 1,200 commercial and residential projects completed.",
+        "fi": "Yli 1 200 valmista koti- ja yritysprojektia."
+      }
+    },
+    "testimonials": {
+      "eyebrow": { "en": "Happy Clients", "fi": "Tyytyväiset asiakkaat" },
+      "title": { "en": "What Our Customers Say", "fi": "Mitä asiakkaamme sanovat" },
+      "items": [
+        {
+          "name": "Sarah Johnson",
+          "role": { "en": "Homeowner", "fi": "Omakotiasuja" },
+          "content": {
+            "en": "The team at VoltSource was incredible. They installed our full smart home system and explained everything perfectly. Very professional!",
+            "fi": "VoltSourcen tiimi oli erinomainen. He asensivat koko älykotijärjestelmämme ja selittivät kaiken selkeästi. Todella ammattimaista!"
+          },
+          "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200"
+        },
+        {
+          "name": "Michael Chen",
+          "role": { "en": "Property Manager", "fi": "Kiinteistöpäällikkö" },
+          "content": {
+            "en": "We use VoltSource for all our commercial properties. Their response time to emergencies is unmatched. Five stars!",
+            "fi": "Käytämme VoltSourcea kaikissa liikekiinteistöissämme. Heidän vasteaikansa hätätilanteissa on vertaansa vailla. Viisi tähteä!"
+          },
+          "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200"
+        }
+      ]
+    },
+    "cta": {
+      "title": { "en": "Need Expert Electrical Help?", "fi": "Tarvitsetko sähköalan asiantuntijaa?" },
+      "description": {
+        "en": "Response times under 60 minutes for emergencies. Expert advice for planned projects.",
+        "fi": "Päivystystilanteissa vasteaika alle 60 minuuttia. Asiantuntevat neuvot myös suunniteltuihin projekteihin."
+      },
+      "quoteCta": { "en": "Request a Free Quote", "fi": "Pyydä ilmainen tarjous" }
+    },
+    "serviceArea": {
+      "eyebrow": { "en": "Service Area", "fi": "Palvelualue" },
+      "title": { "en": "Serving the Greater Joensuu Region", "fi": "Palvelemme Joensuun seudulla" },
+      "description": {
+        "en": "We provide premium electrical services within a 50 km radius of Joensuu. Our mobile units are fully stocked and ready to respond quickly to your location.",
+        "fi": "Tarjoamme laadukkaita sähköpalveluja 50 kilometrin säteellä Joensuusta. Liikkuvat yksikkömme ovat täysin varusteltuja ja valmiita reagoimaan nopeasti kohteeseesi."
+      },
+      "areas": ["Joensuu Keskusta", "Rantakylä", "Kontiolahti", "Noljakka"]
+    }
+  },
+  "services": {
+    "headerTitle": { "en": "Our Services", "fi": "Palvelumme" },
+    "headerText": {
+      "en": "We offer an exhaustive range of electrical solutions while maintaining the highest standards of safety and technical excellence.",
+      "fi": "Tarjoamme kattavan valikoiman sähköalan ratkaisuja tinkimättä turvallisuudesta tai teknisestä laadusta."
+    },
+    "featureItems": [
+      { "en": "Certified Technicians", "fi": "Sertifioidut asentajat" },
+      { "en": "Safety Guaranteed", "fi": "Turvallisuus taattu" },
+      { "en": "Quality Materials", "fi": "Laadukkaat materiaalit" },
+      { "en": "Clean Workmanship", "fi": "Siisti työnjälki" }
+    ],
+    "descriptionSuffix": {
+      "en": "Our licensed technicians utilize state-of-the-art diagnostic tools to ensure every job is done right the first time.",
+      "fi": "Luvanvaraiset asentajamme käyttävät nykyaikaisia diagnostiikkatyökaluja varmistaakseen, että työ tehdään oikein kerralla."
+    },
+    "guaranteeTitle": { "en": "Quality & Safety Guarantee", "fi": "Laatu- ja turvallisuustakuu" },
+    "guaranteeText": {
+      "en": "We stand behind our work with a 12-month parts and labor guarantee. Every installation is tested to exceed national health and safety standards.",
+      "fi": "Seisomme työmme takana 12 kuukauden osa- ja työtakuulla. Jokainen asennus testataan niin, että se ylittää kansalliset turvallisuusvaatimukset."
+    }
+  },
+  "about": {
+    "eyebrow": { "en": "Our Story", "fi": "Tarinamme" },
+    "title": { "en": "Illuminating Futures Since 2010", "fi": "Valoa tulevaisuuteen vuodesta 2010" },
+    "paragraphs": [
+      {
+        "en": "VoltSource began with a simple mission: to provide the most reliable, professional, and transparent electrical services in the region. What started as a single-van operation has grown into a leading team of master electricians trusted by thousands of families and businesses.",
+        "fi": "VoltSource syntyi yksinkertaisesta tavoitteesta: tarjota alueen luotettavimmat, ammattimaisimmat ja läpinäkyvimmät sähköpalvelut. Yhden pakettiauton toiminnasta on kasvanut johtava mestarisähköasentajien tiimi, johon tuhannet perheet ja yritykset luottavat."
+      },
+      {
+        "en": "We believe that electrical work is about more than just wires and panels—it's about the safety of your family and the continuity of your business. That's why we never compromise on quality or cut corners.",
+        "fi": "Uskomme, että sähkötyöt ovat enemmän kuin johtoja ja keskuksia — kyse on perheesi turvallisuudesta ja yrityksesi toiminnan jatkuvuudesta. Siksi emme koskaan tingi laadusta emmekä oikaise kulmista."
+      }
+    ],
+    "imageAlt": { "en": "Team working", "fi": "Tiimi työssä" },
+    "values": [
+      {
+        "id": "safety",
+        "title": { "en": "Uncompromising Safety", "fi": "Tinkimätön turvallisuus" },
+        "text": {
+          "en": "Safety isn't just a priority; it's our core identity.",
+          "fi": "Turvallisuus ei ole vain prioriteetti, vaan osa identiteettiämme."
+        }
+      },
+      {
+        "id": "quality",
+        "title": { "en": "Precision Quality", "fi": "Tarkka laatu" },
+        "text": {
+          "en": "We get it right the first time, every time.",
+          "fi": "Teemme työn oikein ensimmäisellä kerralla, joka kerta."
+        }
+      },
+      {
+        "id": "commitment",
+        "title": { "en": "Local Commitment", "fi": "Paikallinen sitoutuminen" },
+        "text": {
+          "en": "Deeply invested in our community's growth.",
+          "fi": "Olemme syvästi sitoutuneita yhteisömme kasvuun."
+        }
+      },
+      {
+        "id": "certification",
+        "title": { "en": "Expert Certification", "fi": "Asiantuntijapätevyys" },
+        "text": {
+          "en": "Continuously trained in the latest advancements.",
+          "fi": "Kouluttaudumme jatkuvasti uusimpiin edistysaskeliin."
+        }
+      }
+    ],
+    "teamEyebrow": { "en": "The Experts", "fi": "Asiantuntijat" },
+    "teamTitle": { "en": "Meet Our Leadership Team", "fi": "Tutustu johtoryhmäämme" },
+    "teamOverlay": {
+      "en": "Certified master electrician with 15+ years of experience.",
+      "fi": "Sertifioitu mestarisähköasentaja, yli 15 vuoden kokemuksella."
+    },
+    "joinTitle": { "en": "Join Our Team", "fi": "Liity tiimiimme" },
+    "joinText": {
+      "en": "We are always looking for certified talent to join our mission.",
+      "fi": "Etsimme jatkuvasti sertifioitua osaamista mukaan missioomme."
+    }
+  },
+  "careers": {
+    "badge": { "en": "We're Hiring", "fi": "Haemme osaajia" },
+    "title": { "en": "Build Your Future with VoltSource", "fi": "Rakenna tulevaisuutesi VoltSourcella" },
+    "description": {
+      "en": "Join a company that values your expertise, invests in your growth, and provides the modern tools you need to succeed.",
+      "fi": "Liity yritykseen, joka arvostaa osaamistasi, panostaa kasvuusi ja tarjoaa modernit työkalut onnistumiseen."
+    },
+    "positionsTitle": { "en": "Open Positions", "fi": "Avoimet työpaikat" },
+    "positionsText": {
+      "en": "Ready to take the next step? Apply for one of our current openings.",
+      "fi": "Valmis ottamaan seuraavan askeleen? Hae nykyisiin avoimiin tehtäviimme."
+    },
+    "applyNow": { "en": "Apply Now", "fi": "Hae nyt" },
+    "noJobs": {
+      "en": "Sorry, no current job openings available!",
+      "fi": "Valitettavasti tällä hetkellä ei ole avoimia työpaikkoja."
+    },
+    "applicationTitle": { "en": "General Application", "fi": "Avoin hakemus" },
+    "form": {
+      "fullName": { "en": "Full Name", "fi": "Koko nimi" },
+      "email": { "en": "Email Address", "fi": "Sähköpostiosoite" },
+      "position": { "en": "Position of Interest", "fi": "Kiinnostava tehtävä" },
+      "resume": { "en": "Resume (Link or Narrative)", "fi": "CV (linkki tai kuvaus)" },
+      "namePlaceholder": { "en": "John Doe", "fi": "Matti Meikäläinen" },
+      "emailPlaceholder": { "en": "john@example.com", "fi": "matti@example.com" },
+      "positionPlaceholder": { "en": "Select a position...", "fi": "Valitse tehtävä..." },
+      "resumePlaceholder": { "en": "Tell us about your experience...", "fi": "Kerro kokemuksestasi..." },
+      "fallbackPositions": [
+        { "en": "Electrician", "fi": "Sähköasentaja" },
+        { "en": "Accountant", "fi": "Kirjanpitäjä" },
+        { "en": "Other / General Interest", "fi": "Muu / yleinen kiinnostus" }
+      ],
+      "submit": { "en": "Submit Application", "fi": "Lähetä hakemus" }
+    }
+  },
+  "contact": {
+    "title": { "en": "Get In Touch", "fi": "Ota yhteyttä" },
+    "description": {
+      "en": "Whether you have an emergency or you're planning a major project, we're here to help you power your possibilities.",
+      "fi": "Olipa kyseessä kiireellinen vika tai suuremman projektin suunnittelu, autamme mielellämme toteuttamaan sähköiset tarpeesi."
+    },
+    "infoTitle": { "en": "Contact Information", "fi": "Yhteystiedot" },
+    "infoItems": [
+      {
+        "id": "call",
+        "title": { "en": "Call Us", "fi": "Soita meille" },
+        "content": "+358 123-456789",
+        "sub": { "en": "Available for emergencies", "fi": "Saatavilla kiireellisiin tilanteisiin" },
+        "href": "tel:+358123456789"
+      },
+      {
+        "id": "email",
+        "title": { "en": "Email Us", "fi": "Lähetä sähköpostia" },
+        "content": "info@voltsource.com",
+        "sub": { "en": "Responsive within 24 hours", "fi": "Vastaamme 24 tunnin sisällä" },
+        "href": "mailto:info@voltsource.com"
+      },
+      {
+        "id": "visit",
+        "title": { "en": "Visit Us", "fi": "Käy toimistolla" },
+        "content": "Yliopistokatu 7",
+        "sub": "80100 Joensuu",
+        "href": "https://maps.google.com"
+      }
+    ],
+    "businessHoursTitle": { "en": "Business Hours", "fi": "Aukioloajat" },
+    "hours": [
+      { "day": { "en": "Mon - Fri", "fi": "Ma - Pe" }, "hours": { "en": "7:00 AM - 3:30 PM", "fi": "7.00 - 15.30" } },
+      { "day": { "en": "Saturday", "fi": "Lauantai" }, "hours": { "en": "8:00 AM - 12:00 PM", "fi": "8.00 - 12.00" } }
+    ],
+    "formTitle": { "en": "Send a Message", "fi": "Lähetä viesti" },
+    "formDescription": {
+      "en": "Have a non-urgent question? Fill out the form below and an expert will get back to you shortly.",
+      "fi": "Onko sinulla ei-kiireellinen kysymys? Täytä alla oleva lomake, niin asiantuntijamme palaa asiaan pian."
+    },
+    "form": {
+      "name": { "en": "Your Name", "fi": "Nimesi" },
+      "namePlaceholder": { "en": "Your Full Name", "fi": "Koko nimesi" },
+      "email": { "en": "Email Address", "fi": "Sähköpostiosoite" },
+      "emailPlaceholder": { "en": "youremail@company.com", "fi": "sinun@email.fi" },
+      "phone": { "en": "Phone Number", "fi": "Puhelinnumero" },
+      "phonePlaceholder": { "en": "(+358) 000-0000", "fi": "(+358) 000-0000" },
+      "service": { "en": "Required Service", "fi": "Tarvittava palvelu" },
+      "serviceOptions": [
+        { "en": "General Inquiry", "fi": "Yleinen tiedustelu" },
+        { "en": "Residential Installation", "fi": "Asuinrakennuksen asennus" },
+        { "en": "Commercial Maintenance", "fi": "Yrityshuolto" },
+        { "en": "Smart Home Upgrade", "fi": "Älykodin päivitys" },
+        { "en": "Emergency Issue", "fi": "Kiireellinen vika" }
+      ],
+      "message": { "en": "Your Message", "fi": "Viestisi" },
+      "messagePlaceholder": { "en": "How can we help you power up?", "fi": "Kuinka voimme auttaa sinua?" }
+    },
+    "secureBadge": { "en": "Safe & Encryption-Protected Form Connection", "fi": "Turvallinen ja salattu lomakeyhteys" }
+  },
+  "quote": {
+    "eyebrow": { "en": "Fast Lead Generation", "fi": "Nopea tarjouspyyntö" },
+    "title": { "en": "Request a Precision Quote", "fi": "Pyydä tarkka tarjous" },
+    "description": {
+      "en": "Fill out the details below and get a data-driven, transparent estimate for your project. No pressure, just professional expertise.",
+      "fi": "Täytä tiedot alle ja saat dataan perustuvan, läpinäkyvän arvion projektistasi. Ei painostusta, vain ammattitaitoista palvelua."
+    },
+    "successTitle": { "en": "Quote Request Received!", "fi": "Tarjouspyyntö vastaanotettu!" },
+    "successText": {
+      "en": "One of our expert project managers will review your requirements and reach out within 2–4 business hours with a preliminary estimate.",
+      "fi": "Yksi projektipäälliköistämme käy läpi tarpeesi ja ottaa yhteyttä 2–4 arkipäivän tunnin sisällä alustavan arvion kanssa."
+    },
+    "referenceLabel": { "en": "Your Reference ID", "fi": "Viitetunnuksesi" },
+    "sections": {
+      "info": { "en": "Your Information", "fi": "Tietosi" },
+      "timeline": { "en": "Timeline & Budget", "fi": "Aikataulu ja budjetti" },
+      "project": { "en": "Project Requirements", "fi": "Projektin tiedot" }
+    },
+    "form": {
+      "fullName": { "en": "Full Name", "fi": "Koko nimi" },
+      "fullNamePlaceholder": { "en": "Alex Carter", "fi": "Matti Meikäläinen" },
+      "phone": { "en": "Phone Number", "fi": "Puhelinnumero" },
+      "phonePlaceholder": { "en": "(+358) 000-0000", "fi": "(+358) 000-0000" },
+      "address": { "en": "Service Address", "fi": "Kohteen osoite" },
+      "addressPlaceholder": { "en": "Yliopistokatu 7, Joensuu", "fi": "Yliopistokatu 7, Joensuu" },
+      "preferredStart": { "en": "Preferred Start", "fi": "Toivottu aloitus" },
+      "budget": { "en": "Estimated Budget", "fi": "Arvioitu budjetti" },
+      "budgetPlaceholder": { "en": "e.g. 500", "fi": "esim. 500" },
+      "primaryService": { "en": "Primary Service", "fi": "Pääpalvelu" },
+      "projectDescription": { "en": "Project Description", "fi": "Projektin kuvaus" },
+      "projectDescriptionPlaceholder": {
+        "en": "Please describe the work needed in detail...",
+        "fi": "Kuvaile tarvittava työ mahdollisimman tarkasti..."
+      },
+      "attachPhotos": { "en": "Attach Photos (Optional)", "fi": "Lisää kuvia (valinnainen)" },
+      "uploadTitle": { "en": "Click to upload or drag & drop", "fi": "Klikkaa ladataksesi tai raahaa tiedosto tähän" },
+      "uploadHint": { "en": "JPG, PNG up to 10MB", "fi": "JPG, PNG enintään 10 Mt" },
+      "submit": { "en": "Generate My Quote Request", "fi": "Luo tarjouspyyntö" },
+      "defaultService": { "en": "Select Service", "fi": "Valitse palvelu" },
+      "serviceOptions": [
+        { "en": "Home Electrical Repairs", "fi": "Kodin sähkökorjaukset" },
+        { "en": "New Installations", "fi": "Uudet asennukset" },
+        { "en": "Lighting Upgrades", "fi": "Valaistuspäivitykset" },
+        { "en": "Panel Upgrades", "fi": "Keskuspäivitykset" },
+        { "en": "EV Charger Installation", "fi": "Sähköauton latausasennus" },
+        { "en": "Commercial Services", "fi": "Yrityspalvelut" },
+        { "en": "Other / Custom Project", "fi": "Muu / räätälöity projekti" }
+      ]
+    },
+    "trustTags": [
+      { "en": "Certified Licensed", "fi": "Sertifioitu ammattilainen" },
+      { "en": "BBB Accredited", "fi": "Luotettava toimija" },
+      { "en": "A+ Security", "fi": "Turvallinen toteutus" },
+      { "en": "Local Union 124", "fi": "Paikallinen kumppani" },
+      { "en": "Verified Safe", "fi": "Varmennettu laatu" }
+    ]
+  },
+  "data": {
+    "services": [
+      {
+        "id": "residential",
+        "title": { "en": "Home Electrical Repairs", "fi": "Kodin sähkökorjaukset" },
+        "description": {
+          "en": "Expert troubleshooting and repairs for all residential electrical issues, from flickering lights to faulty outlets.",
+          "fi": "Asiantuntevaa vianetsintää ja korjauksia kaikkiin kodin sähköongelmiin, välkkyvistä valoista viallisiin pistorasioihin."
+        }
+      },
+      {
+        "id": "installations",
+        "title": { "en": "New Installations", "fi": "Uudet asennukset" },
+        "description": {
+          "en": "Professional installation of wiring, appliances, and systems for new builds and renovations.",
+          "fi": "Ammattimainen johdotusten, laitteiden ja järjestelmien asennus uudis- ja saneerauskohteisiin."
+        }
+      },
+      {
+        "id": "lighting",
+        "title": { "en": "Lighting Upgrades", "fi": "Valaistuspäivitykset" },
+        "description": {
+          "en": "Modern indoor and outdoor lighting solutions to enhance your property's beauty and energy efficiency.",
+          "fi": "Modernit sisä- ja ulkovalaistusratkaisut, jotka parantavat kiinteistösi ilmettä ja energiatehokkuutta."
+        }
+      },
+      {
+        "id": "panels",
+        "title": { "en": "Panel Upgrades", "fi": "Keskuspäivitykset" },
+        "description": {
+          "en": "Safe and efficient fuse box and electrical panel upgrades to meet modern power demands.",
+          "fi": "Turvalliset ja tehokkaat sulake- ja sähkökeskusten päivitykset vastaamaan nykyaikaisia tehontarpeita."
+        }
+      },
+      {
+        "id": "ev-charging",
+        "title": { "en": "EV Charger Installation", "fi": "Sähköauton latausasennus" },
+        "description": {
+          "en": "Certified installation of home and commercial electric vehicle charging stations.",
+          "fi": "Sertifioitu kotien ja yritysten sähköautojen latausasemien asennus."
+        }
+      },
+      {
+        "id": "commercial",
+        "title": { "en": "Commercial Services", "fi": "Yrityspalvelut" },
+        "description": {
+          "en": "Comprehensive electrical solutions for businesses, offices, and retail spaces.",
+          "fi": "Kattavat sähköalan ratkaisut yrityksille, toimistoille ja liiketiloille."
+        }
+      }
+    ],
+    "team": [
+      {
+        "name": "David Wilson",
+        "role": { "en": "Master Electrician", "fi": "Mestarisähköasentaja" },
+        "image": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      {
+        "name": "James Miller",
+        "role": { "en": "Senior Project Lead", "fi": "Vanhempi projektipäällikkö" },
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400"
+      }
+    ],
+    "jobs": []
+  }
+}
